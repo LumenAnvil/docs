@@ -6,24 +6,13 @@ Build Lumengate, deploy it to testnet, and split some funds. You need the Rust t
 
 ## Prerequisites
 
-```bash
-rustc --version
-stellar --version
-```
+Follow the [Lumengate installation instructions](../install.md#lumengate) for the Rust toolchain, contract build target, and Stellar CLI.
 
 You also need a funded testnet identity configured in the Stellar CLI, and a token (for example, a testnet asset's contract) to distribute.
 
 ## 1. Build
 
-Soroban contracts build with the Stellar CLI, not plain cargo:
-
-```bash
-git clone https://github.com/LumenAnvil/Lumengate.git
-cd Lumengate
-stellar contract build
-```
-
-Run the test suite (native test target):
+Clone and build the contract as described in the installation guide. Run the test suite from the Lumengate checkout (native test target):
 
 ```bash
 cargo test

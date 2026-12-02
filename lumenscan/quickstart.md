@@ -6,11 +6,7 @@ Inspect a deployed contract's interface. You need the Rust toolchain; no network
 
 ## 1. Install
 
-```bash
-git clone https://github.com/LumenAnvil/Lumenscan.git
-cd Lumenscan
-cargo install --path .
-```
+Follow the [Lumenscan installation instructions](../install.md#lumenscan).
 
 ## 2. Inspect a deployed contract
 

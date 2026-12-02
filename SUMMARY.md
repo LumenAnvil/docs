@@ -1,6 +1,7 @@
 # Table of contents
 
 * [LumenAnvil](README.md)
+* [Installation](install.md)
 
 ## Lumenprint — scaffold
 
