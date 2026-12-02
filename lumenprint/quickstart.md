@@ -4,24 +4,9 @@ Generate a Soroban contract project and build it. You need the Rust toolchain an
 
 > Commands and flags below reflect the intended design; confirm against your build's `--help` and README.
 
-## Prerequisites
-
-- Rust (a recent stable toolchain) and the WASM contract build target
-- The Stellar CLI (`stellar`), used to build contract projects
-- Verify with:
-
-```bash
-rustc --version
-stellar --version
-```
-
 ## 1. Install Lumenprint
 
-```bash
-git clone https://github.com/LumenAnvil/Lumenprint.git
-cd Lumenprint
-cargo install --path .
-```
+Follow the [Lumenprint installation instructions](../install.md#lumenprint) before generating your first contract.
 
 ## 2. Generate a project
 
